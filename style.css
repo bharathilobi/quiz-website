@@ -1,0 +1,547 @@
+/* ==========================================================================
+   GLOBAL RESET & PREMIUM APP TYPOGRAPHY
+   ========================================================================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8; /* Crisp clear greyish blue tint background */
+    color: #1e293b;
+}
+
+/* ==========================================================================
+   1. FRONT PAGE / LOGIN SYSTEM
+   ========================================================================== */
+.front-page{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: url("img4.jpg") no-repeat center/cover;
+}
+
+.login-container{
+    width: 100%;
+    max-width:400px;
+    padding: 0 15px;
+}
+
+.login-form{
+    background:#ffffff;
+    padding: 40px 30px;
+    border-radius:16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.login-form h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#1e3a8a;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.login-form input{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:2px solid #e2e8f0;
+    border-radius:8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.login-form input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.submit-btn,
+.signup-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight: 700;
+    cursor:pointer;
+    margin-top:10px;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.submit-btn{
+    background:#1e3a8a;
+    color:white;
+}
+
+.submit-btn:hover {
+    background: #111827;
+}
+
+.signup-btn{
+    background:#f59e0b; /* Bright Amber for secondary conversion trigger */
+    color:#000000;
+}
+
+.signup-btn:hover {
+    background: #d97706;
+}
+
+/* ==========================================================================
+   2. REGISTRATION / SIGN UP
+   ========================================================================== */
+.sign-up{
+  background: url("img5.jpg") no-repeat center/cover;
+  height:100vh;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.signup-container{
+    width: 100%;
+    max-width:380px;
+    padding: 0 15px;
+}
+
+.signup-form{
+    background:#ffffff;
+    padding: 40px 30px;
+    border-radius:16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.signup-form h2{
+    text-align:center;
+    margin-bottom:25px;
+    color: #1e3a8a;
+    font-weight: 800;
+}
+
+.signup-form input{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:2px solid #e2e8f0;
+    border-radius:8px;
+    outline: none;
+}
+
+.signup-form button{
+    width:100%;
+    padding:14px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight: 700;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.signup-form button:hover{
+    background-color: #111827;
+}
+
+/* ==========================================================================
+   3. STICKY INTERACTIVE NAVBAR
+   ========================================================================== */
+.navbar{
+  height: 75px;
+  background-color: #0f172a; /* Pitch Corporate Dark Obsidian Slate */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.logo{
+  color: white;
+  font-weight: 800;
+  font-size: 26px;
+}
+
+.logo span{
+  color: #ffb703; /* Radiant Golden Yellow */
+}
+
+.navlist{
+  display: flex;
+  gap: 25px;
+}
+
+.navlist a{
+  text-decoration: none;
+  color: #cbd5e1;
+  transition: 0.3s;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.navlist a:hover{
+  color: #ffb703;
+}
+
+/* ==========================================================================
+   4. HOME/DASHBOARD BANNER & FEATURES BLOCK
+   ========================================================================== */
+.home{
+  background: url("img6.jpg") no-repeat center/cover;
+  min-height: 100vh;
+  width:100%;
+}
+
+.banner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.content{
+    width:50%;
+}
+
+.content h1{
+    font-size:52px;
+    font-weight: 800;
+    color:#1e3a8a;
+    line-height: 1.15;
+    margin-bottom:20px;
+}
+
+.content p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+    color: #475569;
+}
+
+.content button{
+    padding:14px 35px;
+    border:none;
+    background:#1e3a8a;
+    color:white;
+    font-size:16px;
+    font-weight: 700;
+    border-radius:8px;
+    cursor:pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 14px rgba(30, 58, 138, 0.3);
+}
+
+.content button:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+.image-box{
+    width:45%;
+}
+
+.image-box img{
+    width:100%;
+    border-radius:20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Feature Panel Card Blocks */
+.features{
+    padding: 80px 8%;
+    text-align:center;
+    background-color: #ffffff; /* Removed dull neon green layout */
+}
+
+.features h2{
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom:40px;
+    color: #1e3a8a;
+}
+
+.content-box{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+}
+
+.content-boxs{
+    background:#f8fafc;
+    padding:30px 25px;
+    width:320px;
+    border-radius:12px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.content-boxs:hover{
+    transform:translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+    border-color: #3b82f6;
+}
+
+.content-boxs h3{
+    color:#1e3a8a;
+    font-size: 20px;
+    margin-bottom:12px;
+}
+
+/* ==========================================================================
+   5. ABOUT PAGE DESIGN PANEL
+   ========================================================================== */
+.About{
+    background: #f1f5f9;
+    padding: 60px 0;
+}
+
+.about-container{
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding:50px 40px;
+    text-align:center;
+    border-radius:16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.about-container h1{
+    color:#1e3a8a;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom:25px;
+}
+
+.about-container p{
+    font-size:17px;
+    line-height:1.7;
+    color: #475569;
+    margin-bottom:25px;
+}
+
+.about-container ul{
+    list-style: none;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.about-container ul li{
+    background: #f8fafc;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin: 12px 0;
+    font-weight: 600;
+    border-left: 4px solid #1e3a8a;
+    color: #1e293b;
+}
+
+/* ==========================================================================
+   6. CONTACT PANEL INTERACTIVE FORM
+   ========================================================================== */
+.Contact{
+    background: #f1f5f9;
+    padding: 60px 0;
+}
+
+.contact-container{
+    width: 100%;
+    max-width:650px;
+    background: white;
+    padding:45px 40px;
+    border-radius:16px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    margin:0 auto;
+}
+
+.contact-container h1{
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom:25px;
+    color:#1e3a8a;
+}
+
+.contact-container input,
+.contact-container textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:2px solid #e2e8f0;
+    border-radius:8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus{
+    border-color: #3b82f6;
+}
+
+/* ==========================================================================
+   7. INTERACTIVE BRIGHT QUIZ LAYOUT (MAIN ATTRACTIVE ZONE)
+   ========================================================================== */
+.Quiz{
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); /* Premium Gradient Overlay */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding: 40px 20px;
+}
+
+.quiz-container{
+    width: 100%;
+    max-width:750px;
+    background: #ffffff;
+    padding: 45px 40px;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.quiz-container h1{
+    font-size: 34px;
+    font-weight: 800;
+    color: #1e3a8a;
+    margin-bottom:30px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+.question{
+    margin-bottom:25px;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.question p{
+    font-size: 18px;
+    font-weight:700;
+    color: #0f172a;
+    margin-bottom:15px;
+}
+
+/* Selection Labels Customization */
+label{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+    padding: 12px 15px;
+    background: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+
+label:hover {
+    background: #f0fdf4;
+    border-color: #22c55e;
+}
+
+/* Native radio box padding spacing alignment */
+label input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #1e3a8a; /* Custom branding radio color override */
+    margin: 0;
+}
+
+.quiz-container button,
+.contact-container button{
+    width:100%;
+    padding:16px;
+    background:#ffb703; /* Bright Gold action target */
+    color: #000000;
+    border:none;
+    border-radius:8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor:pointer;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(255, 183, 3, 0.2);
+}
+
+.quiz-container button:hover,
+.contact-container button:hover{
+    background: #e0a100;
+    transform: translateY(-1px);
+}
+
+#result{
+    text-align:center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top:25px;
+    color:#22c55e;
+    background: #f0fdf4;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* ==========================================================================
+   8. MEDIA QUERIES CROSS DISPLAYS RESPONSIVENESS
+   ========================================================================== */
+@media screen and (max-width: 780px){
+    .navbar {
+        padding: 0 20px;
+    }
+    .navlist {
+        display: none;
+        position: absolute;
+        top: 75px;
+        right: 0;
+        background-color: #0f172a;
+        flex-direction: column;
+        width: 200px;
+        padding: 20px;
+    }
+    #menu-toggle:checked ~ .navlist{
+        display: flex;
+    }
+    .nav-btn{
+        display: block;
+    }
+
+    .banner{
+        flex-direction:column;
+        text-align:center;
+        padding: 40px 20px;
+    }
+    .content, .image-box{
+        width:100%;
+    }
+    .content h1{
+        font-size:35px;
+    }
+    .content-box{
+        flex-direction:column;
+        align-items:center;
+    }
+    .content-boxs {
+        width: 100%;
+    }
+    .about-container, .contact-container, .quiz-container {
+        width: 95%;
+        padding: 25px 20px;
+    }
+}

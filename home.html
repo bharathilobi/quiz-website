@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<title></title>
+</head>
+<body>
+<div class="navbar">
+
+  <div class="logo">
+    <h1>Quiz<span>App</span></h1>
+  </div>
+
+    <input type="checkbox" id="menu-toggle">
+
+  <div class="navlist">
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="index.html">Login</a>
+    <a href="#contacts">Contact</a>
+  </div>
+
+  <div class="nav-right">
+
+    <label for="menu-toggle" class="nav-btn">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+
+    
+  </div>
+
+</div>
+<div class="home">
+
+    <section class="banner">
+        <div class="content">
+            <h1>Test Your Knowledge</h1>
+            <p>
+                Challenge yourself with exciting quizzes and improve your skills.
+            </p>
+            <button type="button" class="signup-btn" onclick="window.location.href='quiz.html'">
+    Start Quiz
+</button>
+            
+        </div>
+
+        <div class="image-box">
+            <img src="img8.jpg">
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>Why Choose Us?</h2>
+
+        <div class="content-box">
+            <div class="content-boxs">
+                <h3>100+ Questions</h3>
+                <p>Practice with different categories.</p>
+            </div>
+
+            <div class="content-boxs">
+                <h3>Timer Quiz</h3>
+                <p>Improve speed and accuracy.</p>
+            </div>
+
+            <div class="content-boxs">
+                <h3>Instant Result</h3>
+                <p>Get score immediately after quiz.</p>
+            </div>
+        </div>
+    </section>
+<!--  rules page  -->
+<div class="About">
+   <div class="about-container" id="about">
+
+        <h1>About Quiz Application</h1>
+
+        <p id="about-text">
+            Welcome to Quiz Application. This website helps users test their knowledge through simple and interactive quizzes.
+</p>
+      <h2>Quiz Rules</h2>
+
+    <ul type="circle">
+    <li>Each question carries 1 mark.</li>
+    <li>No negative marking for wrong answers.</li>
+    <li>Read each question carefully.</li>
+    <li>Only one option can be selected.</li>
+    <li>Answers cannot be changed after submission.</li>
+    <li>Complete the quiz within the time limit.</li>
+    <li>Do not refresh the page during the quiz.</li>
+    <li>Scores are calculated automatically.</li>
+    <li>Valid login is required to start the quiz.</li>
+    <li>Results are displayed after submission.</li>
+   </ul>
+
+    <button  class="submit-btn"  onclick="showMore()">Read More</button>
+
+    </div>
+</div>
+
+ 
+
+<!--  contact page  -->
+<div class="Contact">
+<div class="contact-container" id="contacts">
+
+    <h1>Contact Us</h1>
+
+    <form id="contactForm">
+
+        <input type="text" id="name" placeholder="Enter Your Name">
+
+        <input type="email" id="email" placeholder="Enter Your Email">
+
+        <textarea id="message" placeholder="Enter Your Message"></textarea>
+
+        <button type="button" onclick="sendMessage()">
+            Submit
+        </button>
+
+    </form>
+
+</div>
+</div>
+
+
+
+
+	
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

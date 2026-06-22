@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title></title>
+
+</head>
+<body>
+	<div class="Quiz">
+	<div class="quiz-container">
+    <h1>Simple Quiz</h1>
+
+    <form id="quizForm">
+
+        <div class="question">
+            <p>1.Which language is used for web page  create?</p>
+            <label><input type="radio" name="q1" value="correct"> HTML</label>
+            <label><input type="radio" name="q1"> Css</label>
+            <label><input type="radio" name="q1"> JS</label>
+        </div>
+
+        <div class="question">
+            <p>2. Which language is used for styling web pages?</p>
+            <label><input type="radio" name="q2" value="correct"> CSS</label>
+            <label><input type="radio" name="q2"> HTML</label>
+            <label><input type="radio" name="q2"> SQL</label>
+        </div>
+
+        <div class="question">
+            <p>3. Which HTML tag is used for a link page?</p>
+            <label><input type="radio" name="q3" value="correct">a</label>
+            <label><input type="radio" name="q3">href</label>
+            <label><input type="radio" name="q3">abbr</label>
+        </div>
+
+        <div class="question">
+            <p>4. Which HTML tag is used for a break?</p>
+            <label><input type="radio" name="q4"> b</label>
+            <label><input type="radio" name="q4" value="correct"> br</label>
+            <label><input type="radio" name="q4"> hr</label>
+        </div>
+
+        <div class="question">
+            <p>5. Which HTML tag is used for a paragraph?</p>
+            <label><input type="radio" name="q5"> h1</label>
+            <label><input type="radio" name="q5" value="correct"> p</label>
+            <label><input type="radio" name="q5"> div</label>
+        </div>
+
+        <button type="button" onclick="checkScore()">Submit</button>
+
+    </form>
+
+    <h2 id="result"></h2>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
